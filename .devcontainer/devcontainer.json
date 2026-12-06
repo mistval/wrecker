@@ -3,7 +3,7 @@
   "image": "mcr.microsoft.com/devcontainers/javascript-node:26",
   "customizations": {
     "vscode": {
-      "extensions": ["Google.google-antigravity"],
+      "extensions": ["Google.google-antigravity", "github.vscode-github-actions"],
       "settings": {
         "google.antigravity.enableTerminalSandbox": false,
         "google.antigravity.toolPermission": "proceed",
